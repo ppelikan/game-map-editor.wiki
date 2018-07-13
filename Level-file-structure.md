@@ -1,6 +1,7 @@
 ## Level file structure
 
-Here is described structure of a files saved by Map Editor.
+Here is described structure of a files saved by the Map Editor.
+For example code, which properly decodes Level files, you can refer to [entirelevel.cpp](https://github.com/ppelikan/game-map-editor/blob/master/entirelevel.cpp) file in the Map Editor sources.
 
 Thanks to the use of file section headers you can selectively ignore unneeded data (for example animations if they are not used by your game).
 
