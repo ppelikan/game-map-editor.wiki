@@ -12,7 +12,7 @@ int32   | always: `85` | File type header part 2
 string<br>(see below) | `"My own level"` | Level name
 int32 | `32` | Tile size X in pixels
 int32 | `32` | Tile size Y in pixels
-int32 | `3`  | Number of animationsa
+int32 | `3`  | Number of animations
 Animations<br>(see below) | `Animation1`<br>`Animation2`<br>`Animation3` | Animations data
 int32 |  always: `99` | Start map data header part 1
 int32 |  always: `80` | Start map data header part 2
@@ -30,7 +30,7 @@ int32 |  always: `99` | End of file header part 2
 
 Data type | Example value | Description
 --------- | ------------- | -----------
-uint32| if name is empty: `0xFFFFFFFF`, <br> otherwise string length in bytes: `8` | String size
+uint32| if string is empty: `0xFFFFFFFF`, <br> otherwise string length in bytes: `8` | String size
 uint16<br> array | 2-byte letters: <br>`'T'`<br>`'e'`<br>`'x'`<br>`'t'` | UTF-16 string letters data array 
 
 ### Animation data structure
