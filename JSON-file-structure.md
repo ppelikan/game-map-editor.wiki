@@ -1,5 +1,7 @@
-Example of 2 layer level (with 2 different animations and 3 events) exported to JSON file:
+Example of 2 layer level (with 2 different animations and 3 events) exported to JSON file:  
+
 Actual key-value expressions may be arranged in different order than stated below, however, this does not affect data integrity, and the JSON file will always be correct.
+
 ```  
 {  
   "level-name": "Level 1",  
