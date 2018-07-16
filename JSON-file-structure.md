@@ -41,5 +41,5 @@ Example of 2 layer level (with 2 different animations and 3 events) exported to 
 * `events` - List (array) of all events  
   - `name` - String containing event name  
   - `parameters` - String containing event custom parameters  
-  - `level-positions` - 2D array containing list of current event's [x,y] positions on the map  
+  - `level-positions` - 2D array containing list of current event's `[x,y]` positions on the map  
 
