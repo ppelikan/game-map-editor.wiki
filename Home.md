@@ -7,4 +7,5 @@ If you are looking for help on how to use Map Editor, make sure you have seen th
 
 ### Using map editor for your own game
 
-[Level file structure description](https://github.com/ppelikan/game-map-editor/wiki/Level-file-structure)
+* [Level file structure description](https://github.com/ppelikan/game-map-editor/wiki/Level-file-structure)<br>
+* [Level JSON file structure description](https://github.com/ppelikan/game-map-editor/wiki/JSON-file-structure)
