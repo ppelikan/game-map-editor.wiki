@@ -1,5 +1,3 @@
-## Level file structure
-
 Here is described structure of a binary files saved by the Map Editor.
 For example code, which properly decodes Level files, you can refer to [entirelevel.cpp](https://github.com/ppelikan/game-map-editor/blob/master/entirelevel.cpp) file in the Map Editor sources.
 
@@ -31,7 +29,7 @@ int32 |  always: `99` | End of file header part 2
 Data type | Example value | Description
 --------- | ------------- | -----------
 uint32| if string is empty: `0xFFFFFFFF`, <br> otherwise string length in bytes: `8` | String size
-uint16<br> array | 2-byte letters: <br>`'T'`<br>`'e'`<br>`'x'`<br>`'t'` | UTF-16 string letters data array 
+UTF-16<br> array | 2-byte letters: <br>`'T'`<br>`'e'`<br>`'x'`<br>`'t'` | UTF-16 string letters data array 
 
 ### Animation data structure
 
