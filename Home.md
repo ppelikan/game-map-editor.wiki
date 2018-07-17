@@ -1,5 +1,3 @@
-## Game Map Editor - Wiki
-
 Welcome to the Game Map Editor wiki. Here you can find some helpful informations about Map Editor.
 
 ### First steps
@@ -7,5 +5,5 @@ If you are looking for help on how to use Map Editor, make sure you have seen th
 
 ### Using map editor for your own game
 
-* [Level file structure description](https://github.com/ppelikan/game-map-editor/wiki/Level-file-structure)<br>
+* [Level binary file structure description](https://github.com/ppelikan/game-map-editor/wiki/Level-binary-file-structure-description)<br>
 * [Level JSON file structure description](https://github.com/ppelikan/game-map-editor/wiki/JSON-file-structure)
