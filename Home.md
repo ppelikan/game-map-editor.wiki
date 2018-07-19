@@ -7,3 +7,4 @@ If you are looking for help on how to use Map Editor, make sure you have seen th
 
 * [Level binary file structure description](https://github.com/ppelikan/game-map-editor/wiki/Level-binary-file-structure-description)<br>
 * [Level JSON file structure description](https://github.com/ppelikan/game-map-editor/wiki/Level-JSON-file-structure)
+* [Texture (tileset) indexing in level files and animations](https://github.com/ppelikan/game-map-editor/wiki/Texture-(tileset)-indexing-in-level-files-and-animations)
