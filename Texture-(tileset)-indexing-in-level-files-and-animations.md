@@ -1,4 +1,4 @@
-Map Editor saves tilesets (texture file) as an one file containing all the tile images used in level. Tiles can be reffered from game by their index number. Each tile has its own index. The two-dimensional array of tile indexes is saved by Map Editor as a level map layer. Also the animated tiles consist of an array containing those indexes in desired order.
+Map Editor saves tilesets (texture file) as an one file containing all the tile images used in level. Tiles can be reffered from game by their index number. Each tile has its own index. The two-dimensional array of tile indexes is saved by Map Editor as a level map layer. Also the animated tile definitions consist of an array containing those indexes in desired order.
 
 In generated tileset image the tiles are indexed in the following order:  
 ![](http://i.xomf.com/vpvns.png)   
